@@ -4,6 +4,7 @@ export const profile = {
   location: "Bhaktapur, Nepal",
   linkedin: "https://www.linkedin.com/in/prashamshya-banepali/",
   email: "prashamshyabanepali20@gmail.com",
+  photo: "/profile.jpg",
   availability: "Open to opportunities",
   introduction: "Exploring the intersection of software, intelligent systems, and real-world problem solving.",
   about: "I'm a Computer Engineering student at Khwopa College of Engineering with a curiosity for how things work—and how to make them better. My interests span software development, deep learning, networking, and cybersecurity.",

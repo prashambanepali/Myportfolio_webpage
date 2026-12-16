@@ -22,9 +22,13 @@ export function Header() {
           className="flex items-center gap-3 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
           aria-label="Prashamshya Banepali, back to top"
         >
-          <span className="flex size-10 items-center justify-center rounded-xl bg-primary font-mono text-sm font-semibold text-primary-foreground">
-            PB
-          </span>
+          <img
+            src={profile.photo}
+            alt=""
+            width={44}
+            height={55}
+            className="h-[55px] w-11 shrink-0 rounded-lg object-contain ring-2 ring-primary ring-offset-2 ring-offset-background"
+          />
           <span className="min-w-0">
             <span className="block truncate text-sm font-semibold tracking-tight">{profile.name}</span>
             <span className="hidden text-xs text-muted-foreground sm:block">Computer Engineering Student</span>
