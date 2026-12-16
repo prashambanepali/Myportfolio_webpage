@@ -4,7 +4,7 @@ import { profile } from "@/lib/portfolio";
 
 export function Footer() {
   return (
-    <footer id="contact" className="scroll-mt-24">
+    <footer>
       <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-20 lg:px-12">
         <div className="relative overflow-hidden rounded-[2rem] bg-accent px-6 py-12 text-accent-foreground sm:px-12 sm:py-16">
           <div className="absolute -top-16 -right-12 size-56 rounded-full border-[36px] border-accent-foreground/8" aria-hidden="true" />
